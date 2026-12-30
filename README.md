@@ -104,10 +104,6 @@ terraform {
 ### variable.tf
 
 ```hcl
-variable "environment" {
-  description = "Deployment environment name"
-  type        = string
-}
 
 variable "dns_records" {
   description = "Map of Azure Private DNS A records"
